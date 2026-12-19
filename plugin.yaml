@@ -1,0 +1,19 @@
+name: hermes-secure-fill
+version: 1.0.0
+description: "Owner-configured HTTPS field filling with exact-match tool-text redaction."
+author: sykuang
+license: MIT
+homepage: https://github.com/sykuang/hermes-secure-fill
+requires_hermes: ">=1.0.0"
+provides_tools:
+  - secure_fill
+  - secure_fill_chat
+provides_hooks:
+  - transform_tool_result
+requires_env: []
+config_schema:
+  rules:
+    type: list
+    default: []
+    label: "Allowed Fill Rules"
+    description: "Owner-configured HTTPS field rules ({id, enabled, origin, path, field_id, env_key, form_id?, query?, revoked?, expires_at?})."
